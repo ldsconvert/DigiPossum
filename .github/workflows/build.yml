@@ -31,9 +31,9 @@ jobs:
           mkdir -p docs/firmware
           cp .pio/build/esp32-cyd/bootloader.bin docs/firmware/
           cp .pio/build/esp32-cyd/partitions.bin docs/firmware/
-         BOOT_APP0="$(find "$HOME/.platformio/packages" -name boot_app0.bin -print -quit)"
-test -n "$BOOT_APP0"
-cp "$BOOT_APP0" docs/firmware/
+          BOOT_APP0="$(find "$HOME/.platformio/packages" -name boot_app0.bin -print -quit)"
+          test -n "$BOOT_APP0"
+          cp "$BOOT_APP0" docs/firmware/
           cp .pio/build/esp32-cyd/firmware.bin docs/firmware/
 
       - uses: actions/upload-pages-artifact@v3
