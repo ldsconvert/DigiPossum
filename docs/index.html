@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DigiPossum Installer</title>
+<style>
+body{font:16px system-ui;background:#171923;color:#f4ead8;max-width:680px;margin:48px auto;padding:0 20px}
+main{background:#252a38;padding:28px;border-radius:18px}h1{color:#f5d76e}
+button{font:600 17px system-ui;padding:14px 22px;border:0;border-radius:10px;background:#f5d76e;color:#222;cursor:pointer}
+esp-web-install-button{display:block;margin:24px 0}small{color:#b9bdc9}
+</style>
+<script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+</head>
+<body><main>
+<h1>🦝 DigiPossum</h1>
+<p>Flash Pickles, your pixel-art opossum desk buddy, to your ESP32 CYD.</p>
+<esp-web-install-button manifest="manifest.json"></esp-web-install-button>
+<p><small>Use Chrome or Edge on a computer. Connect the CYD by USB and select its serial port.</small></p>
+<p><small>Installer is enabled only after a successful firmware build has been published.</small></p>
+</main></body></html>
